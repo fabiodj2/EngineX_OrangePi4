@@ -1,0 +1,7 @@
+release,seconds,condition
+v5.6-rc2,41.925,controlled
+v5.6-dev4a,37.753,controlled
+v5.6-dev4b,38.784,mesa_seed
+v5.6-dev4c3,47.756336,cold
+v5.6-dev4c3,35.15993,warm
+v5.6-dev4c4,36.190377,warm_debug_off

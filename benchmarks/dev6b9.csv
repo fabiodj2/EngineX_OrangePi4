@@ -1,0 +1,5 @@
+stage,metric,seconds,scope
+J31H2,system_boot,46.600,historical_reported
+J31H2,directboot,35.386,historical_reported
+J31H2,manager_ready,34.302,historical_reported
+J32G7B,ready_wait,59,first_session_new_cache
