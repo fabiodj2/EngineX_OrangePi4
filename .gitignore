@@ -1,0 +1,19 @@
+# Private runtime material — never commit
+logs/
+private/
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.img
+*.UPD
+*.sqsh
+*.ext4
+*.so
+*.key
+*.pem
+.env
+access-token
+__pycache__/
+.DS_Store
